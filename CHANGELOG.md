@@ -6,6 +6,12 @@ All notable changes to PS Toolbox will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.12.5] - 2026-12-04
+
+### Fixed
+- Download EGMS: the area picker no longer loops forever on small screens (for example a laptop at 125 % scaling). After 3 failed tries it stops and offers to try again.
+
+
 ## [0.12.4] - 2026-11-05
 
 ### Added
